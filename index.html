@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QuizMate — Learn a little. Achieve a lot.</title>
+<title>QuizBlss — Learn a little. Achieve a lot.</title>
 <style>
 :root{--ink:#25213a;--muted:#77738b;--bg:#f7f6fc;--card:#fff;--line:#e9e6f2;--purple:#7655d9;--purple2:#eee9ff;--green:#16865c;--red:#c34c62;--shadow:0 12px 35px #34205c0c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 16px;font-weight:650}.primary{background:var(--purple);color:white}.soft{background:var(--purple2);color:var(--purple)}.plain{background:white;border:1px solid var(--line);color:var(--ink)}.danger{background:#fff0f2;color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}
@@ -32,7 +32,7 @@ main{max-width:1120px;margin:34px auto;padding:0 22px}.hero{background:linear-gr
   <div class="question-preview" style="background:#fbfaff">
     <span class="pill">NEW · LESSON UPLOAD</span>
     <h3 style="margin:10px 0 4px">Turn your lesson into a quiz</h3>
-    <p class="sub" style="margin-bottom:12px">Upload a PDF, Word document, or text file. QuizMate will read it and prepare questions.</p>
+    <p class="sub" style="margin-bottom:12px">Upload a PDF, Word document, or text file. QuizBlss will read it and prepare questions.</p>
     <div class="field"><label for="lessonFile">Choose your lesson file</label><input id="lessonFile" type="file" accept=".pdf,.docx,.txt" onchange="readLessonFile(this.files[0])"></div>
     <div id="lessonStatus" class="notice hidden" aria-live="polite"></div>
     <div class="row"><div class="field"><label for="genCount">Number of questions</label><select id="genCount"><option>5</option><option selected>10</option><option>15</option><option>20</option><option>25</option><option>30</option><option>40</option><option>50</option><option>60</option><option>75</option><option>100</option></select></div><div class="field"><label for="genType">Question type</label><select id="genType"><option value="mixed">Mixed types</option><option value="mc">Multiple choice</option><option value="id">Identification</option><option value="tf">True or false</option></select></div></div>
@@ -65,7 +65,7 @@ main{max-width:1120px;margin:34px auto;padding:0 22px}.hero{background:linear-gr
 <script src="https://unpkg.com/mammoth@1.8.0/mammoth.browser.min.js"></script>
 <script>
 let lessonText='';
-const KEY='quizmate_library_v1';
+const KEY='quizblss_library_v1';
 let quizzes=load(),draft=[],activeQuiz=null,answers=[],current=0,mode='practice',timerId=null,secondsLeft=0;
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
 function persist(){localStorage.setItem(KEY,JSON.stringify(quizzes))}
